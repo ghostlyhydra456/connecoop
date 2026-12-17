@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>PS2CoopLauncher</AssemblyName>
+    <RootNamespace>PS2CoopLauncher</RootNamespace>
+    <StartupObject>PS2CoopLauncher.Program</StartupObject>
+    <Version>1.0.0</Version>
+    <Company>GhostlyHydra</Company>
+    <Product>PS2 Coop Launcher</Product>
+
+    <!-- one file, uses the .NET already installed on this PC (nothing extra to download) -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+</Project>
